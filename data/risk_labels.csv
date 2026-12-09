@@ -1,25 +1,25 @@
 pool_id,timestamp,protocol,chain,symbol,apy_total,apy_base,apy_reward,tvl_usd,total_supply_usd,total_borrow_usd,utilization_rate,utilization_source,protocol_type,risk_label,risk_flags
-03c3a7fe-96e7-438a-98fb-950b438e6ffc,2026-12-08 20:58:47+00:00,zerobase-cedefi,Arbitrum,USDC,9.0,7.0,2.0,772993,0,0,,,cedefi,yellow,"tvl_low ($772,993)"
+03c3a7fe-96e7-438a-98fb-950b438e6ffc,2026-12-09 23:44:36+00:00,zerobase-cedefi,Arbitrum,USDC,9.0,7.0,2.0,772993,0,0,,,cedefi,yellow,"tvl_low ($772,993)"
 0c795123-f6a0-412f-92e8-11fbb598ac08,2026-07-09 11:47:34+00:00,yo-protocol,Arbitrum,USDC,3.9765,3.9765,0.0,532494,0,0,,,unknown,yellow,"tvl_low ($532,494)"
 1550613c-d60c-4d78-b370-0a7ec8a24dc7,2026-09-12 12:27:29+00:00,harmonix-finance,Arbitrum,USDC,6.8309,6.8309,0.0,502209,0,0,,,structured_product,yellow,"tvl_low ($502,209)"
-218505e7-996f-4a82-a845-6cf85734b00e,2026-12-08 20:58:47+00:00,woofi-earn,Arbitrum,USDC,5.7092,5.7092,0.0,930621,0,0,,,yield_aggregator,yellow,"tvl_low ($930,621)"
-2f8a6fe9-de80-5c65-ad86-d800ee4e9f25,2026-12-08 20:58:47+00:00,atoma,Arbitrum,USDC,21.1578,21.1578,0.0,663745,0,0,,,unknown,red,"tvl_low ($663,745); age_unknown; apy_anomaly (21.2% vs median 3.3%)"
-41ef5890-d6f4-4c54-9c39-4505a7bac672,2026-11-28 17:14:20+00:00,deltaprime,Arbitrum,USDC,10.5348,10.5348,0.0,509564,0,0,0.0,defillama,lending,red,"tvl_low ($509,564); apy_anomaly (10.5% vs median 3.3%)"
-4c45cc9e-e1a4-43c9-8a3d-687d96abb07c,2026-12-08 20:58:47+00:00,fluid-lending,Arbitrum,USDC,4.16,4.16,0.0,57996412,0,0,0.0,defillama,lending,green,none
-64cc3eff-3bc1-5257-8d09-5f3c1be1728f,2026-12-08 20:58:47+00:00,spark-savings,Arbitrum,USDT,4.25,4.25,0.0,1095491,0,0,,,unknown,yellow,age_unknown
-655edf24-3235-4fe3-a06a-f3bf8b259bc5,2026-12-08 20:58:47+00:00,zerobase-cedefi,Arbitrum,USDT,9.0,7.0,2.0,7609458,0,0,,,cedefi,green,none
-7aab7b0f-01c1-4467-bc0d-77826d870f19,2026-12-08 20:58:47+00:00,aave-v3,Arbitrum,USDC,0.3702,0.3702,0.0,618293,0,0,0.872467,onchain,lending,yellow,"tvl_low ($618,293)"
-85247b13-8180-44e7-b38c-4d324cc68a92,2026-12-08 20:58:47+00:00,compound-v3,Arbitrum,USDT,2.5126,2.5126,0.0,3003306,0,0,0.697246,onchain,lending,green,none
+218505e7-996f-4a82-a845-6cf85734b00e,2026-12-09 23:44:36+00:00,woofi-earn,Arbitrum,USDC,5.6703,5.6703,0.0,930811,0,0,,,yield_aggregator,yellow,"tvl_low ($930,811)"
+2f8a6fe9-de80-5c65-ad86-d800ee4e9f25,2026-12-09 23:44:36+00:00,atoma,Arbitrum,USDC,18.8252,18.8252,0.0,667922,0,0,,,unknown,red,"tvl_low ($667,922); age_unknown; apy_anomaly (18.8% vs median 3.1%)"
+41ef5890-d6f4-4c54-9c39-4505a7bac672,2026-11-28 17:14:20+00:00,deltaprime,Arbitrum,USDC,10.5348,10.5348,0.0,509564,0,0,0.0,defillama,lending,red,"tvl_low ($509,564); apy_anomaly (10.5% vs median 3.1%)"
+4c45cc9e-e1a4-43c9-8a3d-687d96abb07c,2026-12-09 23:44:36+00:00,fluid-lending,Arbitrum,USDC,3.98,3.98,0.0,57803001,0,0,0.0,defillama,lending,green,none
+64cc3eff-3bc1-5257-8d09-5f3c1be1728f,2026-12-09 23:44:36+00:00,spark-savings,Arbitrum,USDT,4.25,4.25,0.0,1095676,0,0,,,unknown,yellow,age_unknown
+655edf24-3235-4fe3-a06a-f3bf8b259bc5,2026-12-09 23:44:36+00:00,zerobase-cedefi,Arbitrum,USDT,9.0,7.0,2.0,7611360,0,0,,,cedefi,green,none
+7aab7b0f-01c1-4467-bc0d-77826d870f19,2026-12-09 23:44:36+00:00,aave-v3,Arbitrum,USDC,0.3708,0.3708,0.0,617627,0,0,0.834129,onchain,lending,yellow,"tvl_low ($617,627)"
+85247b13-8180-44e7-b38c-4d324cc68a92,2026-12-09 23:44:36+00:00,compound-v3,Arbitrum,USDT,2.5216,2.5216,0.0,2975292,0,0,0.700346,onchain,lending,green,none
 85f878ab-9ae3-4524-afa5-f1356dfb361f,2026-05-04 10:52:50+00:00,euler-v2,Arbitrum,USDC,1.4208,1.4208,0.0,591940,0,0,0.0,defillama,lending,yellow,"tvl_low ($591,940)"
 8d58514b-1013-4fb0-8cd0-0f1147ed16f4,2026-12-03 10:46:04+00:00,autofinance,Arbitrum,USDC,7.7698,5.5845,2.1853,523554,0,0,,,yield_aggregator,yellow,"tvl_low ($523,554)"
 8db29638-56de-488a-8b4a-991759ba1544,2026-12-04 17:29:56+00:00,compound-v3,Arbitrum,USDC,0.0,0.0,0.0,818439,0,0,0.722778,onchain,lending,yellow,"tvl_low ($818,439)"
 91a13ad5-0687-4d6f-a789-da86b149d817,2026-03-31 11:37:58+00:00,euler-v2,Arbitrum,USDC,3.0354,3.0354,0.0,549101,0,0,0.0,defillama,lending,yellow,"tvl_low ($549,101)"
 a8e3d841-2788-4647-ad54-5a36fac451b1,2026-12-08 20:58:47+00:00,aave-v3,Arbitrum,DAI,1.5523,1.5523,0.0,584824,0,0,0.747643,onchain,lending,yellow,"tvl_low ($584,824)"
 b22b6780-61ca-48d5-a18a-9b9f055c7e63,2026-04-23 10:12:20+00:00,merkl,Arbitrum,USDC,0.0,0.0,0.0,3199319,0,0,,,unknown,yellow,age_unknown
-c48595c8-49bc-4853-80e4-f18c470bbfc3,2026-12-08 20:58:47+00:00,gains-network,Arbitrum,USDC,18.3105,18.3105,0.0,2602103,0,0,,,perpetuals_vault,red,apy_anomaly (18.3% vs median 3.3%)
+c48595c8-49bc-4853-80e4-f18c470bbfc3,2026-12-09 23:44:36+00:00,gains-network,Arbitrum,USDC,18.9847,18.9847,0.0,2601490,0,0,,,perpetuals_vault,red,apy_anomaly (19.0% vs median 3.1%)
 ce5e5dea-3782-4ce9-8f14-0222450116ae,2026-07-19 10:17:29+00:00,allbridge-classic,Arbitrum,USDC,0.0616,0.0616,0.0,551309,0,0,,,bridge,yellow,"tvl_low ($551,309)"
-d0e11625-79b9-40e3-b01f-a473af961995,2026-12-08 20:58:47+00:00,dolomite,Arbitrum,USDC,3.2405,3.2405,0.0,1354090,0,0,0.0,defillama,lending,green,none
+d0e11625-79b9-40e3-b01f-a473af961995,2026-12-09 23:44:36+00:00,dolomite,Arbitrum,USDC,3.0852,3.0852,0.0,1440709,0,0,0.0,defillama,lending,green,none
 d8870f77-a386-4e31-affe-3a77320f041c,2026-04-30 10:44:24+00:00,beefy,Arbitrum,USDC,2.4246,0.0,0.0,1152415,0,0,,,yield_aggregator,green,none
-d9c395b9-00d0-4426-a6b3-572a6dd68e54,2026-12-08 20:58:47+00:00,compound-v3,Arbitrum,USDC,1.9392,1.9392,0.0,6573168,0,0,0.545817,onchain,lending,green,none
-d9fa8e14-0447-4207-9ae8-7810199dfa1f,2026-12-08 20:58:47+00:00,aave-v3,Arbitrum,USDC,3.3481,3.3481,0.0,18320963,0,0,0.872467,onchain,lending,green,none
+d9c395b9-00d0-4426-a6b3-572a6dd68e54,2026-12-09 23:44:36+00:00,compound-v3,Arbitrum,USDC,1.9226,1.9226,0.0,6662952,0,0,0.534065,onchain,lending,green,none
+d9fa8e14-0447-4207-9ae8-7810199dfa1f,2026-12-09 23:44:36+00:00,aave-v3,Arbitrum,USDC,2.9928,2.9928,0.0,26571220,0,0,0.834129,onchain,lending,green,none
 da45ac62-f5e8-4692-b939-cb4a085baa43,2026-06-01 14:45:44+00:00,euler-v2,Arbitrum,USDC,1.2884,1.2884,0.0,559857,0,0,0.0,defillama,lending,yellow,"tvl_low ($559,857)"
