@@ -1,4 +1,5 @@
 protocol,symbol,apy_total,tvl_usd,risk_label,current_protocol,current_apy,apy_improvement,gross_gain_usd,net_benefit_usd,breakeven_days,gas_cost_usd,capital_usd,horizon_days,recommendation
-gains-network,USDC,10.4347,2380653,green,aave-v3,0.4261,10.0086,0.16131669534246573,-0.2386833046575343,74.4,0.4,19.61,30,WAIT
-fluid-lending,USDC,5.11,60321042,green,aave-v3,0.4261,4.6839,0.07549420191780823,-0.3245057980821918,159.0,0.4,19.61,30,WAIT
+gains-network,USDC,9.6198,2381239,green,aave-v3,0.4261,9.1937,0.14818229342465752,-0.2518177065753425,81.0,0.4,19.61,30,WAIT
+fluid-lending,USDC,5.1,60189657,green,aave-v3,0.4261,4.6739,0.07533302383561642,-0.3246669761643836,159.3,0.4,19.61,30,WAIT
 beefy,USDC,2.4246,1152415,green,aave-v3,0.4261,1.9985,0.0322114397260274,-0.3677885602739726,372.5,0.4,19.61,30,WAIT
+compound-v3,USDC,1.8442,7596341,green,aave-v3,0.4261,1.4181000000000001,0.022856663835616443,-0.37714333616438356,525.0,0.4,19.61,30,WAIT
